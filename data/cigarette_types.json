@@ -1,0 +1,40 @@
+{
+    "cigarette_types": [
+        {
+            "name": "Marlboro Red",
+            "nicotine_content": 0.8,
+            "brand": "Marlboro",
+            "category": "Regular"
+        },
+        {
+            "name": "Marlboro Light",
+            "nicotine_content": 0.6,
+            "brand": "Marlboro",
+            "category": "Light"
+        },
+        {
+            "name": "Camel Regular",
+            "nicotine_content": 0.8,
+            "brand": "Camel",
+            "category": "Regular"
+        },
+        {
+            "name": "Camel Light",
+            "nicotine_content": 0.6,
+            "brand": "Camel",
+            "category": "Light"
+        },
+        {
+            "name": "Newport Regular",
+            "nicotine_content": 0.8,
+            "brand": "Newport",
+            "category": "Regular"
+        },
+        {
+            "name": "Newport Light",
+            "nicotine_content": 0.6,
+            "brand": "Newport",
+            "category": "Light"
+        }
+    ]
+} 
